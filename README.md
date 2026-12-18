@@ -23,4 +23,4 @@ I enjoy building responsive web applications and turning designs into working in
 
 ## Portfolio
 
-[Visit my portfolio](https://portfolio-react-silk-nu.vercel.app/)
+[Visit my portfolio](https://portfolio-v2-zeta-navy.vercel.app/)
